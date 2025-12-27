@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin Orders</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+<h1>Orders Dashboard</h1>
+<div id="orders"></div>
+
+<script>
+const orders = JSON.parse(localStorage.getItem("orders")) || [];
+document.getElementById("orders").innerHTML =
+  orders.map(o => `<p>${o.name} – ${o.total} – ${o.payment}</p>`).join("");
+</script>
+
+</body>
+</html>

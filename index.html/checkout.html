@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Checkout – Dolcera</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand">
+    <img src="Logo.jpeg" class="logo">
+    <div class="brand-text">
+      <div class="dolcera">Dolcera</div>
+      <div class="delight">Delight</div>
+    </div>
+  </div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="cart.html">Cart (<span id="cartCount">0</span>)</a>
+    <button id="darkToggle">🌙</button>
+  </nav>
+</header>
+
+<main>
+<h2>Checkout</h2>
+<form id="orderForm">
+  <input type="text" name="name" placeholder="Your Name" required><br><br>
+  <input type="text" name="phone" placeholder="Phone" required><br><br>
+  <input type="text" name="location" placeholder="Location" required><br><br>
+  <select name="payment" required>
+    <option value="Cash">Cash</option>
+    <option value="InstaPay">InstaPay</option>
+  </select>
+  <textarea name="order_details" id="order_details" hidden></textarea>
+  <input type="text" name="order_total" id="order_total" hidden>
+  <br><br>
+  <button type="submit">Place Order</button>
+</form>
+</main>
+
+<footer>
+  <p><strong>Because everyone deserves dessert.</strong></p>
+  <div class="socials">
+    <a href="https://www.instagram.com/dolcera.bakery.101/" target="_blank">Instagram</a>
+    <a href="https://www.tiktok.com/@dolcra.delight" target="_blank">TikTok</a>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script src="app.js"></script>
+<script src="darkmode.js"></script>
+</body>
+</html>

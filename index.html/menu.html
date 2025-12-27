@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Menu – Dolcera</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand">
+    <img src="Logo.jpeg" class="logo">
+    <div class="brand-text">
+      <div class="dolcera">Dolcera</div>
+      <div class="delight">Delight</div>
+    </div>
+  </div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="cart.html">Cart (<span id="cartCount">0</span>)</a>
+    <button id="darkToggle">🌙</button>
+  </nav>
+</header>
+
+<main>
+<section class="section menu-grid">
+  <div class="menu-item">
+    <h3>Gluten-Free Cake</h3>
+    <p>350 EGP</p>
+    <button onclick="addToCart('Gluten-Free Cake',350)">Add</button>
+  </div>
+  <div class="menu-item">
+    <h3>Sugar-Free Cookies</h3>
+    <p>180 EGP</p>
+    <button onclick="addToCart('Sugar-Free Cookies',180)">Add</button>
+  </div>
+  <div class="menu-item">
+    <h3>Lactose-Free Cupcakes</h3>
+    <p>250 EGP</p>
+    <button onclick="addToCart('Lactose-Free Cupcakes',250)">Add</button>
+  </div>
+  <div class="menu-item">
+    <h3>Keto Brownies</h3>
+    <p>220 EGP</p>
+    <button onclick="addToCart('Keto Brownies',220)">Add</button>
+  </div>
+</section>
+<br>
+<a href="cart.html"><button>Go to Cart</button></a>
+</main>
+
+<footer>
+  <p><strong>Because everyone deserves dessert.</strong></p>
+  <div class="socials">
+    <a href="https://www.instagram.com/dolcera.bakery.101/" target="_blank">Instagram</a>
+    <a href="https://www.tiktok.com/@dolcra.delight" target="_blank">TikTok</a>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+<script src="darkmode.js"></script>
+</body>
+</html>

@@ -1,0 +1,149 @@
+@import url('https://fonts.googleapis.com/css2?family=Alex+Brush&display=swap');
+
+:root {
+  --dark-brown: #4b230b;
+  --dark-brown-2: #4c240d;
+  --gray-orange: #9c715d;
+  --light-red: #f0e9e9;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+  background: var(--light-red);
+  color: var(--dark-brown);
+  transition: background 0.4s, color 0.4s;
+}
+
+/* HEADER */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: white;
+  border-bottom: 2px solid var(--gray-orange);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo {
+  width: 70px;
+}
+
+.brand-text {
+  line-height: 1;
+}
+
+.dolcera {
+  font-family: 'Alex Brush', cursive;
+  font-size: 64px;
+}
+
+.delight {
+  font-style: italic;
+  color: var(--gray-orange);
+}
+
+/* NAV */
+nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  font-weight: bold;
+  color: var(--dark-brown);
+}
+
+nav a:hover {
+  color: var(--gray-orange);
+}
+
+#darkToggle {
+  margin-left: 10px;
+}
+
+/* BOXES */
+.section {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.box-container {
+  display: grid;
+  gap: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.box {
+  background: white;
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+}
+
+/* MENU */
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+.menu-item {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 12px rgba(0,0,0,0.1);
+}
+
+.menu-item button {
+  margin-top: 10px;
+}
+
+/* BUTTONS */
+button {
+  background: var(--dark-brown);
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: var(--dark-brown-2);
+}
+
+/* FOOTER */
+footer {
+  background: white;
+  padding: 20px;
+  text-align: center;
+  border-top: 2px solid var(--gray-orange);
+}
+
+.socials a {
+  margin: 0 10px;
+  font-size: 20px;
+  color: var(--dark-brown);
+}
+
+/* DARK MODE */
+body.dark {
+  background: #1a0f0a;
+  color: #f0e9e9;
+}
+
+body.dark header,
+body.dark footer,
+body.dark .box,
+body.dark .menu-item {
+  background: #2a1a12;
+}
